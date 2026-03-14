@@ -1,0 +1,5 @@
+{
+  "name": "Express-Bite",
+  "description": "Una aplicación de pedidos de comida rápida diseñada con arquitectura limpia y principios SOLID.",
+  "requestFramePermissions": []
+}
